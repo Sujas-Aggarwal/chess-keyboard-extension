@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TakeTakeTake Keyboard Moves",
+  "version": "0.1.0",
+  "description": "Type chess moves like e2e4 on taketaketake.com and have them played on the canvas board.",
+  "content_scripts": [
+    {
+      "matches": ["https://taketaketake.com/*", "https://*.taketaketake.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
